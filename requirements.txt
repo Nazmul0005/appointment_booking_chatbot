@@ -1,0 +1,14 @@
+# requirements.txt - Required packages for the medical chatbot
+
+# OpenAI API for conversational AI
+openai
+
+# Optional packages for enhanced functionality
+python-dotenv # For environment variables
+colorama   # For colored terminal output
+tabulate    # For formatted table display
+
+# Development dependencies (optional)
+pytest     # For testing
+black        # For code formatting
+flake8        # For code linting
